@@ -14,10 +14,10 @@
             android:id="@+id/dialpad_toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            android:background="@color/color_primary"
+            android:background="?attr/iosSystemBackground"
             app:menu="@menu/menu_dialpad"
             app:title="@string/dialpad"
-            app:titleTextAppearance="@style/AppTheme.ActionBar.TitleTextStyle" />
+            app:titleTextAppearance="@style/IosHeadline" />
 
     </org.fossify.commons.views.MyAppBarLayout>
 
@@ -79,7 +79,7 @@
             android:id="@+id/dialpad_divider"
             android:layout_width="match_parent"
             android:layout_height="1dp"
-            android:background="@drawable/divider"
+            android:background="?attr/iosSeparator"
             app:layout_constraintBottom_toTopOf="@+id/dialpad_input" />
 
         <org.fossify.commons.views.MyEditText
@@ -91,7 +91,7 @@
             android:inputType="phone"
             android:layoutDirection="ltr"
             android:textCursorDrawable="@null"
-            android:textSize="@dimen/dialpad_text_size"
+            android:textAppearance="@style/IosLargeTitle"
             app:layout_constraintBottom_toTopOf="@+id/dialpad_wrapper"
             app:layout_constraintEnd_toStartOf="@+id/dialpad_clear_char"
             app:layout_constraintStart_toStartOf="parent" />
@@ -123,9 +123,8 @@
             android:layout_width="@dimen/dialpad_button_size"
             android:layout_height="@dimen/dialpad_button_size"
             android:layout_marginBottom="@dimen/activity_margin"
-            android:background="@drawable/circle_button_background_ripple"
+            android:background="@drawable/ios_call_button"
             android:contentDescription="@string/call_number"
-            android:elevation="@dimen/small_margin"
             android:padding="@dimen/normal_margin"
             android:src="@drawable/ic_phone_vector"
             app:layout_constraintBottom_toBottomOf="parent"

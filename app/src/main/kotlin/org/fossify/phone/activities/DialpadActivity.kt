@@ -38,15 +38,16 @@ import org.fossify.commons.extensions.value
 import org.fossify.commons.extensions.viewBinding
 import org.fossify.commons.helpers.ContactsHelper
 import org.fossify.commons.helpers.KeypadHelper
-import org.fossify.commons.helpers.LOWER_ALPHA_INT
 import org.fossify.commons.helpers.MyContactsContentProvider
 import org.fossify.commons.helpers.NavigationIcon
 import org.fossify.commons.helpers.REQUEST_CODE_SET_DEFAULT_DIALER
 import org.fossify.commons.helpers.isOreoPlus
 import org.fossify.commons.models.contacts.Contact
+import org.fossify.phone.BuildConfig
 import org.fossify.phone.R
 import org.fossify.phone.adapters.ContactsAdapter
 import org.fossify.phone.databinding.ActivityDialpadBinding
+import org.fossify.phone.ui.IosUi
 import org.fossify.phone.extensions.addCharacter
 import org.fossify.phone.extensions.areMultipleSIMsAvailable
 import org.fossify.phone.extensions.boundingBox
@@ -102,7 +103,9 @@ class DialpadActivity : SimpleActivity() {
             setupMaterialScrollListener(binding.dialpadList, binding.dialpadAppbar)
         }
 
-        if (checkAppSideloading()) {
+        // Debug builds of this fork are intentionally unsigned/re-signed, so
+        // Commons' official-signature check is a false positive. Release keeps it.
+        if (!BuildConfig.DEBUG && checkAppSideloading()) {
             return
         }
 
@@ -138,7 +141,8 @@ class DialpadActivity : SimpleActivity() {
             ).forEach {
                 it.background =
                     ResourcesCompat.getDrawable(resources, R.drawable.pill_background, theme)
-                it.background?.alpha = LOWER_ALPHA_INT
+                // Full opacity: the iOS key fill is already a subtle token color.
+                it.background?.alpha = 255
             }
         }
 
@@ -210,7 +214,7 @@ class DialpadActivity : SimpleActivity() {
                 color = properPrimaryColor.getContrastColor()
             )
             dialpadCallButton.setImageDrawable(callIcon)
-            dialpadCallButton.background.applyColorFilter(properPrimaryColor)
+            dialpadCallButton.background.applyColorFilter(IosUi.green(this@DialpadActivity))
 
             letterFastscroller.textColor = getProperTextColor().getColorStateList()
             letterFastscroller.pressedTextColor = properPrimaryColor

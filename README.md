@@ -1,4 +1,14 @@
-# Fossify Phone
+# Dialer
+
+> **Upstream attribution / NOTICE:** This project is a fork of
+> [Fossify Phone](https://github.com/FossifyOrg/Phone) by FossifyOrg, licensed
+> under the GNU General Public License v3.0. All original copyright headers and
+> the `LICENSE` file are preserved. This fork changes only the presentation
+> layer; functionality is unchanged. Inter is bundled under the SIL Open Font
+> License (see `docs/licenses/Inter-OFL.txt`). Icons are from permissively
+> licensed Phosphor/Lucide sets. No Apple assets are used.
+
+## Upstream Fossify Phone
 <img alt="Logo" src="graphics/icon.webp" width="120" />
 
 <a href='https://play.google.com/store/apps/details?id=org.fossify.phone'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' height=80/></a> <a href="https://f-droid.org/packages/org.fossify.phone/"><img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/></a> <a href="https://apt.izzysoft.de/fdroid/index/apk/org.fossify.phone"><img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt="Get it on IzzyOnDroid" height=80/></a>

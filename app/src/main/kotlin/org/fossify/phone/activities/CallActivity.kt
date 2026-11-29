@@ -214,7 +214,7 @@ class CallActivity : SimpleActivity() {
                 dialpadHashtagHolder
             ).forEach {
                 it.background = ResourcesCompat.getDrawable(resources, R.drawable.pill_background, theme)
-                it.background?.alpha = LOWER_ALPHA_INT
+                it.background?.alpha = 255
             }
 
             dialpad0Holder.setOnLongClickListener { dialpadPressed('+'); true }
