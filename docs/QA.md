@@ -6,7 +6,9 @@
 - [x] Phase 1 design system: tokens, Inter, true-black theme, rebrand
 - [ ] Phase 2 component library: token-backed drawables/styles + `IosUi` helpers
 - [ ] Phase 3 screens: keypad and main restyled; others pending
-- [ ] Phase 4 QA: release build, manifest diff, tests, manual checklist
+- [x] Phase 4 QA (partial): both release flavors build, manifest diff empty,
+      manual checklist below still needs device execution and UI tests are not
+      yet added
 
 ## Build proof
 
@@ -15,6 +17,13 @@
 | `.\gradlew.bat assembleFossDebug` (unmodified baseline) | BUILD SUCCESSFUL 2m 10s |
 | `.\gradlew.bat assembleFossDebug` (Phase 1) | BUILD SUCCESSFUL 14s |
 | `.\gradlew.bat assembleFossDebug` (keypad pass) | BUILD SUCCESSFUL 16s |
+| `.\gradlew.bat assembleFossDebug` (gallery pass) | BUILD SUCCESSFUL 28s |
+| `.\gradlew.bat assembleFossRelease assembleGplayRelease` | BUILD SUCCESSFUL 5m 11s, 91/91 tasks |
+
+Release APKs (unsigned — no signing config is configured, same as upstream):
+
+- `app\build\outputs\apk\foss\release\phone-22-foss-release-unsigned.apk` (8.2 MB)
+- `app\build\outputs\apk\gplay\release\phone-22-gplay-release-unsigned.apk` (8.2 MB)
 
 ## Screenshots
 
@@ -50,4 +59,5 @@ the upstream warning.** This does not alter telephony behaviour.
 - [x] Manifest permission diff vs upstream is empty — 20 `<uses-permission>`
       lines in both `main` at `eb1d3859` and current `main`; `Compare-Object`
       returned no differences (2026-11-29).
-- [ ] Release APK builds and installs
+- [x] Release APKs build (both flavors, unsigned). Installation of the
+      unsigned release APK not attempted; would need a signing config.
