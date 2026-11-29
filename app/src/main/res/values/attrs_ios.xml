@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="iosLabel" format="color" />
+    <attr name="iosSecondaryLabel" format="color" />
+    <attr name="iosTertiaryLabel" format="color" />
+    <attr name="iosSeparator" format="color" />
+    <attr name="iosSystemBackground" format="color" />
+    <attr name="iosSecondarySystemBackground" format="color" />
+    <attr name="iosTertiarySystemBackground" format="color" />
+    <attr name="iosGroupedBackground" format="color" />
+    <attr name="iosSecondarySystemGroupedBackground" format="color" />
+    <attr name="iosTertiarySystemGroupedBackground" format="color" />
+    <attr name="iosFill" format="color" />
+    <attr name="iosSecondaryFill" format="color" />
+    <attr name="iosBlue" format="color" />
+    <attr name="iosGreen" format="color" />
+    <attr name="iosRed" format="color" />
+    <attr name="iosOrange" format="color" />
+    <attr name="iosYellow" format="color" />
+    <attr name="iosTeal" format="color" />
+    <attr name="iosIndigo" format="color" />
+    <attr name="iosPurple" format="color" />
+    <attr name="iosPink" format="color" />
+    <attr name="iosGray" format="color" />
+    <attr name="iosGray2" format="color" />
+    <attr name="iosGray3" format="color" />
+    <attr name="iosGray4" format="color" />
+    <attr name="iosGray5" format="color" />
+    <attr name="iosGray6" format="color" />
+    <attr name="iosWhiteLabel" format="color" />
+</resources>

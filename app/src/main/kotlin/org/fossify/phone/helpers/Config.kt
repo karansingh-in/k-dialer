@@ -135,4 +135,8 @@ class Config(context: Context) : BaseConfig(context) {
     var alwaysShowFullscreen: Boolean
         get() = prefs.getBoolean(ALWAYS_SHOW_FULLSCREEN, false)
         set(alwaysShowFullscreen) = prefs.edit().putBoolean(ALWAYS_SHOW_FULLSCREEN, alwaysShowFullscreen).apply()
+
+    var iosTrueBlack: Boolean
+        get() = prefs.getBoolean(IOS_TRUE_BLACK, false)
+        set(enabled) = prefs.edit().putBoolean(IOS_TRUE_BLACK, enabled).apply()
 }

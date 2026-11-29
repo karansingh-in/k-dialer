@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="AppTheme.Base">
+        <item name="iosLabel">@color/ios_label_dark</item>
+        <item name="iosSecondaryLabel">@color/ios_secondary_label_dark</item>
+        <item name="iosTertiaryLabel">@color/ios_tertiary_label_dark</item>
+        <item name="iosSeparator">@color/ios_separator_dark</item>
+        <item name="iosSystemBackground">@color/ios_background_dark</item>
+        <item name="iosSecondarySystemBackground">@color/ios_secondary_background_dark</item>
+        <item name="iosTertiarySystemBackground">@color/ios_tertiary_background_dark</item>
+        <item name="iosGroupedBackground">@color/ios_grouped_background_dark</item>
+        <item name="iosSecondarySystemGroupedBackground">@color/ios_secondary_grouped_dark</item>
+        <item name="iosTertiarySystemGroupedBackground">@color/ios_tertiary_grouped_dark</item>
+        <item name="iosFill">@color/ios_fill_dark</item>
+        <item name="iosSecondaryFill">@color/ios_secondary_fill_dark</item>
+        <item name="iosBlue">@color/ios_blue_dark</item>
+        <item name="iosGreen">@color/ios_green_dark</item>
+        <item name="iosRed">@color/ios_red_dark</item>
+        <item name="iosOrange">@color/ios_orange_dark</item>
+        <item name="iosYellow">@color/ios_yellow_dark</item>
+        <item name="iosTeal">@color/ios_teal_dark</item>
+        <item name="iosIndigo">@color/ios_indigo_dark</item>
+        <item name="iosPurple">@color/ios_purple_dark</item>
+        <item name="iosPink">@color/ios_pink_dark</item>
+        <item name="iosGray">@color/ios_gray</item>
+        <item name="iosGray2">@color/ios_gray2_dark</item>
+        <item name="iosGray3">@color/ios_gray3_dark</item>
+        <item name="iosGray4">@color/ios_gray4_dark</item>
+        <item name="iosGray5">@color/ios_gray5_dark</item>
+        <item name="iosGray6">@color/ios_gray6_dark</item>
+        <item name="iosWhiteLabel">@color/ios_white_label</item>
+    </style>
+</resources>

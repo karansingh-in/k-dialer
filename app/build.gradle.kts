@@ -112,7 +112,8 @@ android {
         )
     }
 
-    namespace = project.property("APP_ID").toString()
+    // Keep the source/R package stable; only the installed app id is rebranded.
+    namespace = project.property("APP_NAMESPACE").toString()
 
     lint {
         checkReleaseBuilds = false

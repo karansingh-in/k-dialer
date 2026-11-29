@@ -1,9 +1,19 @@
 package org.fossify.phone.activities
 
+import android.os.Bundle
 import org.fossify.commons.activities.BaseSimpleActivity
 import org.fossify.phone.R
+import org.fossify.phone.helpers.Config
 
 open class SimpleActivity : BaseSimpleActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        // Presentation-only opt-in; no telephony or permission logic is touched.
+        if (Config.newInstance(this).iosTrueBlack) {
+            setTheme(R.style.AppTheme_TrueBlack)
+        }
+        super.onCreate(savedInstanceState)
+    }
+
     override fun getAppIconIDs() = arrayListOf(
         R.mipmap.ic_launcher_red,
         R.mipmap.ic_launcher_pink,

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Opt-in OLED theme. Inherits the current light/dark AppTheme and only
+         replaces the surfaces that benefit from true black. -->
+    <style name="AppTheme.TrueBlack" parent="AppTheme">
+        <item name="iosSystemBackground">@color/ios_background_dark</item>
+        <item name="iosSecondarySystemBackground">@color/ios_secondary_background_black</item>
+        <item name="iosTertiarySystemBackground">@color/ios_tertiary_background_black</item>
+        <item name="iosGroupedBackground">@color/ios_grouped_background_dark</item>
+        <item name="iosSecondarySystemGroupedBackground">@color/ios_secondary_grouped_black</item>
+        <item name="iosTertiarySystemGroupedBackground">@color/ios_tertiary_grouped_black</item>
+        <item name="iosFill">@color/ios_fill_black</item>
+        <item name="iosSeparator">@color/ios_separator_black</item>
+        <item name="iosLabel">@color/ios_label_dark</item>
+        <item name="iosSecondaryLabel">@color/ios_secondary_label_dark</item>
+        <item name="iosTertiaryLabel">@color/ios_tertiary_label_dark</item>
+    </style>
+</resources>

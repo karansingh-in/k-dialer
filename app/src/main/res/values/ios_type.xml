@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Named Inter type scale. Never use ad-hoc text sizes in layouts. -->
+<resources>
+    <style name="IosLargeTitle">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.0118</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="IosTitle1">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.0125</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="IosTitle2">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.0136</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="IosTitle3">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.0125</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="IosHeadline">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.0088</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="IosBody">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:letterSpacing">-0.0059</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="IosCallout">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">-0.0063</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="IosSubhead">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">-0.0033</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="IosFootnote">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="IosCaption1">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="IosCaption2">
+        <item name="android:fontFamily">@font/inter_font</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.0091</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+</resources>

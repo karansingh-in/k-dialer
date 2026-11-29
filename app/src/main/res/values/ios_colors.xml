@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- iOS semantic palette. Values are documented in docs/DESIGN.md. -->
+<resources>
+    <!-- Light -->
+    <color name="ios_label_light">#FF000000</color>
+    <color name="ios_secondary_label_light">#99000000</color>
+    <color name="ios_tertiary_label_light">#4D000000</color>
+    <color name="ios_separator_light">#4A3C3C43</color>
+    <color name="ios_background_light">#FFFFFFFF</color>
+    <color name="ios_secondary_background_light">#FFF2F2F7</color>
+    <color name="ios_tertiary_background_light">#FFFFFFFF</color>
+    <color name="ios_grouped_background_light">#FFF2F2F7</color>
+    <color name="ios_secondary_grouped_light">#FFFFFFFF</color>
+    <color name="ios_tertiary_grouped_light">#FFF2F2F7</color>
+    <color name="ios_fill_light">#FFE5E5EA</color>
+    <color name="ios_secondary_fill_light">#FFD1D1D6</color>
+
+    <!-- Dark -->
+    <color name="ios_label_dark">#FFFFFFFF</color>
+    <color name="ios_secondary_label_dark">#99EBEBF5</color>
+    <color name="ios_tertiary_label_dark">#4DEBEBF5</color>
+    <color name="ios_separator_dark">#A6545458</color>
+    <color name="ios_background_dark">#FF000000</color>
+    <color name="ios_secondary_background_dark">#FF1C1C1E</color>
+    <color name="ios_tertiary_background_dark">#FF2C2C2E</color>
+    <color name="ios_grouped_background_dark">#FF000000</color>
+    <color name="ios_secondary_grouped_dark">#FF1C1C1E</color>
+    <color name="ios_tertiary_grouped_dark">#FF2C2C2E</color>
+    <color name="ios_fill_dark">#FF2C2C2E</color>
+    <color name="ios_secondary_fill_dark">#FF3A3A3C</color>
+
+    <!-- True black (OLED) -->
+    <color name="ios_secondary_background_black">#FF101014</color>
+    <color name="ios_tertiary_background_black">#FF1C1C1E</color>
+    <color name="ios_secondary_grouped_black">#FF101014</color>
+    <color name="ios_tertiary_grouped_black">#FF1C1C1E</color>
+    <color name="ios_fill_black">#FF1C1C1E</color>
+    <color name="ios_separator_black">#FF2A2A2E</color>
+
+    <!-- System colors (shared by schemes where identical) -->
+    <color name="ios_blue_light">#FF007AFF</color>
+    <color name="ios_blue_dark">#FF0A84FF</color>
+    <color name="ios_green_light">#FF34C759</color>
+    <color name="ios_green_dark">#FF30D158</color>
+    <color name="ios_red_light">#FFFF3B30</color>
+    <color name="ios_red_dark">#FFFF453A</color>
+    <color name="ios_orange_light">#FFFF9500</color>
+    <color name="ios_orange_dark">#FFFF9F0A</color>
+    <color name="ios_yellow_light">#FFFFCC00</color>
+    <color name="ios_yellow_dark">#FFFFD60A</color>
+    <color name="ios_teal_light">#FF30B0C7</color>
+    <color name="ios_teal_dark">#FF40C8E0</color>
+    <color name="ios_indigo_light">#FF5856D6</color>
+    <color name="ios_indigo_dark">#FF5E5CE6</color>
+    <color name="ios_purple_light">#FFAF52DE</color>
+    <color name="ios_purple_dark">#FFBF5AF2</color>
+    <color name="ios_pink_light">#FFFF2D55</color>
+    <color name="ios_pink_dark">#FFFF375F</color>
+    <color name="ios_gray">#FF8E8E93</color>
+    <color name="ios_gray2_light">#FFAEAEB2</color>
+    <color name="ios_gray2_dark">#FF636366</color>
+    <color name="ios_gray3_light">#FFC7C7CC</color>
+    <color name="ios_gray3_dark">#FF48484A</color>
+    <color name="ios_gray4_light">#FFD1D1D6</color>
+    <color name="ios_gray4_dark">#FF3A3A3C</color>
+    <color name="ios_gray5_light">#FFE5E5EA</color>
+    <color name="ios_gray5_dark">#FF2C2C2E</color>
+    <color name="ios_gray6_light">#FFF2F2F7</color>
+    <color name="ios_gray6_dark">#FF1C1C1E</color>
+    <color name="ios_white_label">#FFFFFFFF</color>
+</resources>

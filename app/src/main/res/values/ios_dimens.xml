@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 4dp grid, 16dp margins, 44dp touch targets. -->
+<resources>
+    <dimen name="ios_space_0">0dp</dimen>
+    <dimen name="ios_space_2">2dp</dimen>
+    <dimen name="ios_space_4">4dp</dimen>
+    <dimen name="ios_space_8">8dp</dimen>
+    <dimen name="ios_space_12">12dp</dimen>
+    <dimen name="ios_space_16">16dp</dimen>
+    <dimen name="ios_space_20">20dp</dimen>
+    <dimen name="ios_space_24">24dp</dimen>
+    <dimen name="ios_space_32">32dp</dimen>
+    <dimen name="ios_space_44">44dp</dimen>
+    <dimen name="ios_space_64">64dp</dimen>
+
+    <dimen name="ios_margin_horizontal">16dp</dimen>
+    <dimen name="ios_touch_target">44dp</dimen>
+    <dimen name="ios_row_height">52dp</dimen>
+    <dimen name="ios_separator_height">1dp</dimen>
+
+    <dimen name="ios_radius_sm">8dp</dimen>
+    <dimen name="ios_radius_control">12dp</dimen>
+    <dimen name="ios_radius_card">14dp</dimen>
+    <dimen name="ios_radius_grouped">16dp</dimen>
+    <dimen name="ios_radius_pill">999dp</dimen>
+
+    <dimen name="ios_avatar_small">40dp</dimen>
+    <dimen name="ios_avatar_medium">52dp</dimen>
+    <dimen name="ios_avatar_large">72dp</dimen>
+    <dimen name="ios_keypad_key">72dp</dimen>
+    <dimen name="ios_call_button">72dp</dimen>
+</resources>
