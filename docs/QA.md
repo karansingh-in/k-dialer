@@ -41,5 +41,7 @@ the upstream warning.** This does not alter telephony behaviour.
 - [ ] Orientation change and tablet/foldable widths
 - [ ] Dark mode / true-black dark
 - [ ] TalkBack and 200% font scale
-- [ ] Manifest permission diff vs upstream is empty
+- [x] Manifest permission diff vs upstream is empty — 20 `<uses-permission>`
+      lines in both `main` at `eb1d3859` and current `main`; `Compare-Object`
+      returned no differences (2026-11-29).
 - [ ] Release APK builds and installs

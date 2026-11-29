@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/iosGroupedBackground">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/ios_space_16">
+
+        <TextView android:text="Large Title" android:textAppearance="@style/IosLargeTitle" android:textColor="?attr/iosLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:text="Title 1" android:textAppearance="@style/IosTitle1" android:textColor="?attr/iosLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:text="Title 2 / Headline / Body" android:textAppearance="@style/IosTitle2" android:textColor="?attr/iosLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:text="Body 17 — The quick brown fox" android:textAppearance="@style/IosBody" android:textColor="?attr/iosLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:text="Footnote 13 / Caption 12" android:textAppearance="@style/IosFootnote" android:textColor="?attr/iosSecondaryLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="@dimen/ios_space_24">
+            <View android:layout_width="48dp" android:layout_height="48dp" android:background="?attr/iosBlue" />
+            <View android:layout_width="48dp" android:layout_height="48dp" android:background="?attr/iosGreen" />
+            <View android:layout_width="48dp" android:layout_height="48dp" android:background="?attr/iosRed" />
+            <View android:layout_width="48dp" android:layout_height="48dp" android:background="?attr/iosFill" />
+        </LinearLayout>
+
+        <TextView android:text="Grouped row" android:textAppearance="@style/IosBody" android:textColor="?attr/iosLabel" android:background="@drawable/ios_grouped_background" android:padding="@dimen/ios_space_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ios_space_24" />
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ios_chevron" android:layout_marginTop="@dimen/ios_space_16" android:contentDescription="Chevron" />
+        <ImageView android:layout_width="@dimen/ios_call_button" android:layout_height="@dimen/ios_call_button" android:src="@drawable/ic_phone_vector" android:background="@drawable/ios_call_button" android:padding="20dp" android:layout_marginTop="@dimen/ios_space_16" android:contentDescription="Call" />
+    </LinearLayout>
+</ScrollView>

@@ -88,6 +88,7 @@ android {
 
     sourceSets {
         getByName("main").java.directories.add("src/main/kotlin")
+        getByName("debug").java.directories.add("src/debug/kotlin")
     }
 
     compileOptions {
