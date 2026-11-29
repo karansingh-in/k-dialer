@@ -18,9 +18,15 @@
 
 ## Screenshots
 
-`docs/screenshots/keypad/light.png` — keypad in light mode.
-`docs/screenshots/keypad/main.png` — main tabs in light mode.
-Dark, true-black and 200%-scale captures still required.
+- `docs/screenshots/keypad/light.png` — keypad, light
+- `docs/screenshots/keypad/dark.png` — keypad, dark
+- `docs/screenshots/keypad/font200.png` — keypad, dark + 200% font scale (no clipping)
+- `docs/screenshots/keypad/main.png` — main tabs, light
+- `docs/screenshots/keypad/settings.png` — settings, light
+
+True-black and tablet captures still required. The debug gallery compiled but
+could not be screenshotted via `am start` because it is intentionally not
+exported; no blank capture is kept.
 
 ## Known verification workaround
 
