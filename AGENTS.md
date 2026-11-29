@@ -12,6 +12,9 @@ Full recon: `docs/RECON.md`. Design tokens: `docs/DESIGN.md` (Phase 1).
 .\gradlew.bat assembleGplayDebug
 .\gradlew.bat assembleFossRelease
 .\gradlew.bat assembleGplayRelease
+# Release APKs are unsigned by default and Android will refuse to install them.
+# Sign them before install (defaults to the local debug keystore for testing):
+.\scripts\sign-release.ps1
 .\gradlew.bat lintFossDebug
 .\gradlew.bat detekt
 ```

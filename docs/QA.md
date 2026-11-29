@@ -20,7 +20,10 @@
 | `.\gradlew.bat assembleFossDebug` (gallery pass) | BUILD SUCCESSFUL 28s |
 | `.\gradlew.bat assembleFossRelease assembleGplayRelease` | BUILD SUCCESSFUL 5m 11s, 91/91 tasks |
 
-Release APKs (unsigned — no signing config is configured, same as upstream):
+Release APKs (unsigned by default — no signing config is configured, same as
+upstream). Sign with `.\scripts\sign-release.ps1` before installing; the signed
+files were verified with `apksigner` (v2 + v3) and installed successfully on an
+API 36 emulator:
 
 - `app\build\outputs\apk\foss\release\phone-22-foss-release-unsigned.apk` (8.2 MB)
 - `app\build\outputs\apk\gplay\release\phone-22-gplay-release-unsigned.apk` (8.2 MB)
